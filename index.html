@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الخطة التسويقية الشاملة: hdf.com.sa - shera3 agency</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Cairo -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            turquoise: '#40E0D0',
+                            sea: '#006994',
+                            dark: '#0f172a',
+                            accent: '#06B6D4',
+                            success: '#10B981',
+                            danger: '#EF4444'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #0f172a 0%, #006994 50%, #40E0D0 100%);
+            background-attachment: fixed;
+            color: #f8fafc;
+            overflow-x: hidden;
+        }
+
+        /* Moving Square Logo Animation */
+        @keyframes logoFloat {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-15px) rotate(3deg); }
+        }
+        .moving-logo {
+            animation: logoFloat 4s ease-in-out infinite;
+            box-shadow: 0 0 30px rgba(64, 224, 208, 0.4);
+            border: 2px solid rgba(64, 224, 208, 0.3);
+        }
+
+        /* Watermark Animation */
+        @keyframes watermarkGlow {
+            0%, 100% { filter: drop-shadow(0 0 5px #40E0D0); opacity: 0.5; }
+            50% { filter: drop-shadow(0 0 20px #40E0D0); opacity: 0.8; }
+        }
+        @keyframes watermarkMove {
+            0% { transform: translate(0, 0); }
+            50% { transform: translate(15px, -15px); }
+            100% { transform: translate(0, 0); }
+        }
+        .floating-watermark {
+            position: fixed;
+            bottom: 2rem;
+            left: 2rem;
+            z-index: 9999;
+            width: 70px;
+            height: 70px;
+            border-radius: 15px;
+            overflow: hidden;
+            animation: watermarkGlow 3s infinite alternate, watermarkMove 6s infinite ease-in-out;
+            cursor: pointer;
+            border: 1px solid rgba(64, 224, 208, 0.5);
+        }
+
+        /* Glass Cards */
+        .glass-card {
+            background: rgba(15, 23, 42, 0.75);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 2rem;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            right: 0;
+            width: 50px;
+            height: 4px;
+            background: #40E0D0;
+            border-radius: 2px;
+        }
+
+        .whatsapp-btn {
+            background: #25D366;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .whatsapp-btn:hover {
+            background: #128C7E;
+            box-shadow: 0 0 25px rgba(37, 211, 102, 0.4);
+        }
+
+        .list-bullet {
+            width: 8px;
+            height: 8px;
+            background: #40E0D0;
+            border-radius: 2px;
+            margin-top: 10px;
+            margin-left: 12px;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased">
+
+    <!-- Floating Watermark -->
+    <a href="https://shera3agency.com/" target="_blank" class="floating-watermark shadow-2xl">
+        <img src="https://i.ibb.co/xKLT4Bgd/file.jpg" alt="Shera3 Agency Watermark" class="w-full h-full object-cover">
+    </a>
+
+    <!-- Header Section -->
+    <header class="pt-20 pb-32 px-4 text-center relative">
+        <div class="mb-12 inline-block">
+            <img src="https://i.ibb.co/xKLT4Bgd/file.jpg" alt="Shera3 Agency Logo" class="w-36 h-36 rounded-2xl moving-logo object-cover mx-auto">
+        </div>
+        
+        <div class="max-w-5xl mx-auto relative z-10">
+            <span class="bg-brand-turquoise/20 text-brand-turquoise px-4 py-1 rounded-full text-sm font-bold mb-4 inline-block border border-brand-turquoise/30 tracking-widest uppercase">متجر HDF - الخطة التسويقية</span>
+            <h1 class="text-5xl md:text-7xl font-black mb-6 tracking-tight text-white drop-shadow-2xl">الخطة التسويقية الشاملة</h1>
+            <h2 class="text-2xl md:text-3xl font-bold text-brand-turquoise/80 mb-8">إدارة حسابات التواصل الاجتماعي + الحملات الإعلانية</h2>
+            <p class="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed font-light">
+                استراتيجية متكاملة لتعزيز الحضور الرقمي وبناء علامة تجارية موثوقة في السوق السعودي.
+            </p>
+        </div>
+    </header>
+
+    <div class="max-w-6xl mx-auto px-4 -mt-20 pb-32 relative z-20">
+
+        <!-- 1. Overview -->
+        <div class="glass-card rounded-3xl p-8 md:p-12 mb-8">
+            <h3 class="text-3xl font-bold text-white section-title">أولاً: نظرة عامة على المشروع</h3>
+            <p class="text-gray-300 text-lg leading-relaxed">
+                يعمل متجر HDF في مجال بيع الأجهزة التقنية، الهواتف الذكية، والإكسسوارات الإلكترونية، ويستهدف شريحة واسعة من المستهلكين داخل المملكة العربية السعودية.
+            </p>
+            <p class="text-gray-300 text-lg leading-relaxed mt-4">
+                تهدف هذه الخطة إلى تعزيز الحضور الرقمي للمتجر، وبناء علامة تجارية موثوقة، وزيادة معدلات التفاعل والتحويل من خلال محتوى احترافي وحملات إعلانية مدروسة.
+            </p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8 text-sm">
+                <div class="bg-white/5 p-4 rounded-xl text-center border border-white/10"><span class="block text-xl mb-2">📸</span> Instagram</div>
+                <div class="bg-white/5 p-4 rounded-xl text-center border border-white/10"><span class="block text-xl mb-2">🎵</span> TikTok</div>
+                <div class="bg-white/5 p-4 rounded-xl text-center border border-white/10"><span class="block text-xl mb-2">👻</span> Snapchat</div>
+                <div class="bg-white/5 p-4 rounded-xl text-center border border-white/10"><span class="block text-xl mb-2">💬</span> WhatsApp Business</div>
+            </div>
+        </div>
+
+        <!-- 2. Objectives -->
+        <div class="glass-card rounded-3xl p-8 md:p-12 mb-8 border-r-8 border-brand-turquoise">
+            <h3 class="text-3xl font-bold text-white section-title">ثانيًا: أهداف الخطة التسويقية</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="flex items-start">
+                    <div class="list-bullet"></div>
+                    <p class="text-gray-200">رفع الوعي بالعلامة التجارية داخل السوق السعودي</p>
+                </div>
+                <div class="flex items-start">
+                    <div class="list-bullet"></div>
+                    <p class="text-gray-200">زيادة عدد المتابعين الحقيقيين على منصات التواصل الاجتماعي</p>
+                </div>
+                <div class="flex items-start">
+                    <div class="list-bullet"></div>
+                    <p class="text-gray-200">تحسين معدلات التفاعل (Engagement Rate)</p>
+                </div>
+                <div class="flex items-start">
+                    <div class="list-bullet"></div>
+                    <p class="text-gray-200">زيادة الزيارات للموقع الإلكتروني وصفحات المنتجات</p>
+                </div>
+                <div class="flex items-start">
+                    <div class="list-bullet"></div>
+                    <p class="text-gray-200">تحفيز عمليات الشراء والتواصل عبر واتساب</p>
+                </div>
+                <div class="flex items-start">
+                    <div class="list-bullet"></div>
+                    <p class="text-gray-200">بناء ثقة طويلة المدى مع العملاء</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. Target Audience -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+            <div class="glass-card rounded-3xl p-8">
+                <h3 class="text-2xl font-bold text-white section-title">ثالثًا: الجمهور المستهدف</h3>
+                <ul class="space-y-4">
+                    <li class="flex items-center text-gray-300"><span class="ml-3 text-brand-turquoise">🎂</span> <span class="font-bold ml-1">العمر:</span> 18 إلى 45 سنة</li>
+                    <li class="flex items-center text-gray-300"><span class="ml-3 text-brand-turquoise">📍</span> <span class="font-bold ml-1">الموقع:</span> المملكة العربية السعودية</li>
+                    <li class="flex items-start text-gray-300"><span class="ml-3 text-brand-turquoise">🔍</span> <div><span class="font-bold">الاهتمامات:</span> الهواتف الذكية، الأجهزة التقنية، الإكسسوارات، العروض.</div></li>
+                    <li class="flex items-start text-gray-300"><span class="ml-3 text-brand-turquoise">🛒</span> <div><span class="font-bold">السلوك الشرائي:</span> مقارنة الأسعار، البحث عن الجودة والضمان.</div></li>
+                </ul>
+            </div>
+
+            <!-- 4. Content Strategy Summary -->
+            <div class="glass-card rounded-3xl p-8">
+                <h3 class="text-2xl font-bold text-white section-title">رابعًا: استراتيجية المحتوى</h3>
+                <div class="space-y-4">
+                    <div class="p-4 bg-white/5 rounded-xl border-r-4 border-brand-turquoise">
+                        <h4 class="font-bold text-white mb-1">محتوى تعريفي بالمنتجات</h4>
+                        <p class="text-xs text-gray-400">صور احترافية للمنتجات، إبراز المميزات التقنية، توضيح السعر والعروض، ودعوة واضحة لاتخاذ إجراء.</p>
+                    </div>
+                    <div class="p-4 bg-white/5 rounded-xl border-r-4 border-brand-accent">
+                        <h4 class="font-bold text-white mb-1">محتوى فيديو (Reels / Shorts)</h4>
+                        <p class="text-xs text-gray-400">فيديوهات قصيرة (10–30 ثانية)، Unboxing، مقارنات، واستعراض الاستخدام اليومي.</p>
+                    </div>
+                    <div class="p-4 bg-white/5 rounded-xl border-r-4 border-blue-400">
+                        <h4 class="font-bold text-white mb-1">محتوى تعليمي وتفاعلي</h4>
+                        <p class="text-xs text-gray-400">نصائح الاختيار، شرح الفروقات، إرشادات الصيانة، استطلاعات رأي، وأسئلة للجمهور.</p>
+                    </div>
+                    <div class="p-4 bg-white/5 rounded-xl border-r-4 border-purple-400">
+                        <h4 class="font-bold text-white mb-1">تجارب العملاء (UGC)</h4>
+                        <p class="text-xs text-gray-400">نشر تقييمات العملاء، صور وفيديوهات حقيقية لتعزيز المصداقية والثقة.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5. Posting Schedule -->
+        <div class="glass-card rounded-3xl p-8 md:p-12 mb-8 bg-brand-sea/20">
+            <h3 class="text-3xl font-bold text-white section-title">خامسًا: خطة النشر والجدولة</h3>
+            <p class="text-gray-300 text-lg leading-relaxed mb-8">
+                تعتمد خطة النشر على الاستمرارية في كافة القنوات (المنشورات، القصص، والفيديوهات القصيرة) لضمان بقاء العلامة التجارية في صدارة اهتمام الجمهور السعودي.
+            </p>
+            <div class="p-8 bg-slate-900/60 rounded-3xl border border-brand-turquoise/30 text-center">
+                <div class="text-brand-turquoise text-5xl mb-4">⏰</div>
+                <p class="text-2xl font-bold text-white">أفضل توقيت للنشر: من 6 مساءً إلى 11 مساءً</p>
+                <p class="text-gray-400 mt-2">متوافق مع ذروة نشاط وسلوك الجمهور في المملكة العربية السعودية.</p>
+            </div>
+        </div>
+
+        <!-- 6 & 7. Interaction & Campaigns -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+            <div class="glass-card rounded-3xl p-8">
+                <h3 class="text-2xl font-bold text-white section-title">سادسًا: إدارة التفاعل</h3>
+                <ul class="space-y-4">
+                    <li class="flex items-start text-gray-300 text-sm leading-relaxed"><span class="ml-2 text-brand-turquoise">⚡</span> الرد السريع والاحترافي على كافة التعليقات والرسائل الخاصة.</li>
+                    <li class="flex items-start text-gray-300 text-sm leading-relaxed"><span class="ml-2 text-brand-turquoise">🤝</span> متابعة استفسارات العملاء بدقة وتحويلها إلى فرص بيع حقيقية.</li>
+                    <li class="flex items-start text-gray-300 text-sm leading-relaxed"><span class="ml-2 text-brand-turquoise">💡</span> تحفيز الجمهور المستمر من خلال الأسئلة المباشرة والعروض الحصرية.</li>
+                    <li class="flex items-start text-gray-300 text-sm leading-relaxed"><span class="ml-2 text-brand-turquoise">⭐️</span> تثبيت التعليقات الإيجابية وإبراز تقييمات العملاء السابقة.</li>
+                </ul>
+            </div>
+            <div class="glass-card rounded-3xl p-8">
+                <h3 class="text-2xl font-bold text-white section-title">سابعًا: الحملات الإعلانية</h3>
+                <div class="space-y-4">
+                    <div class="flex items-center p-3 bg-white/5 rounded-xl border border-white/10">
+                        <span class="w-3 h-3 bg-brand-turquoise rounded-full ml-3"></span>
+                        <div>
+                            <p class="text-white font-bold text-sm">حملات الوعي بالعلامة التجارية</p>
+                            <p class="text-xs text-gray-400">الترويج للمتجر وزيادة الوصول والظهور.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center p-3 bg-white/5 rounded-xl border border-white/10">
+                        <span class="w-3 h-3 bg-brand-turquoise rounded-full ml-3"></span>
+                        <div>
+                            <p class="text-white font-bold text-sm">حملات التفاعل والزيارات</p>
+                            <p class="text-xs text-gray-400">تعزيز التفاعل وتوجيه المستخدمين لصفحات المنتجات.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center p-3 bg-white/5 rounded-xl border border-white/10">
+                        <span class="w-3 h-3 bg-brand-turquoise rounded-full ml-3"></span>
+                        <div>
+                            <p class="text-white font-bold text-sm">حملات التحويل</p>
+                            <p class="text-xs text-gray-400">تشجيع عمليات الشراء المباشرة أو التواصل عبر واتساب.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 8. Organic Growth -->
+        <div class="glass-card rounded-3xl p-8 md:p-12 mb-8 border-l-8 border-brand-accent">
+            <h3 class="text-3xl font-bold text-white section-title">ثامنًا: استراتيجيات النمو بدون ميزانية</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white/5 p-6 rounded-2xl border border-white/10">
+                    <h4 class="text-brand-turquoise font-bold mb-3">التعاون والمجتمعات</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">التعاون مع صناع محتوى (Micro Influencers) مقابل منتجات، والنشر النشط داخل مجموعات التقنية والتسوق السعودية.</p>
+                </div>
+                <div class="bg-white/5 p-6 rounded-2xl border border-white/10">
+                    <h4 class="text-brand-turquoise font-bold mb-3">الانتشار الفيروسي</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">الاستفادة القصوى من الترندات على TikTok وReels، وتنظيم مسابقات بسيطة لزيادة قاعدة المتابعين.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 9 & 10. Identity & KPIs -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+            <div class="glass-card rounded-3xl p-8">
+                <h3 class="text-2xl font-bold text-white section-title">تاسعًا: الهوية البصرية وبناء الثقة</h3>
+                <ul class="space-y-3 text-sm text-gray-300">
+                    <li class="flex items-center"><span class="list-bullet !mt-0 ml-2"></span> توحيد الألوان والخطوط لبناء هوية بصرية قوية.</li>
+                    <li class="flex items-center"><span class="list-bullet !mt-0 ml-2"></span> استخدام الشعار بشكل ثابت واحترافي على كافة التصاميم.</li>
+                    <li class="flex items-center"><span class="list-bullet !mt-0 ml-2"></span> إبراز سياسات الضمان والاستبدال لتعزيز الأمان.</li>
+                    <li class="flex items-center"><span class="list-bullet !mt-0 ml-2"></span> تسليط الضوء على سرعة الشحن وجودة الخدمة.</li>
+                </ul>
+            </div>
+            <div class="glass-card rounded-3xl p-8">
+                <h3 class="text-2xl font-bold text-white section-title">عاشرًا: مؤشرات الأداء (KPIs)</h3>
+                <div class="grid grid-cols-1 gap-2 text-xs">
+                    <div class="p-3 bg-brand-turquoise/10 rounded-lg font-bold border border-brand-turquoise/20">● نمو عدد المتابعين الحقيقيين</div>
+                    <div class="p-3 bg-brand-turquoise/10 rounded-lg font-bold border border-brand-turquoise/20">● معدل التفاعل (Engagement Rate)</div>
+                    <div class="p-3 bg-brand-turquoise/10 rounded-lg font-bold border border-brand-turquoise/20">● عدد الرسائل والاستفسارات الواردة</div>
+                    <div class="p-3 bg-brand-turquoise/10 rounded-lg font-bold border border-brand-turquoise/20">● عدد زيارات الموقع الإلكتروني ومعدل التحويل</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Conclusion -->
+        <div class="glass-card rounded-3xl p-12 text-center border-t-2 border-brand-turquoise">
+            <h3 class="text-4xl font-black text-white mb-6">الخلاصة</h3>
+            <p class="text-gray-300 max-w-4xl mx-auto leading-relaxed text-lg mb-12">
+                تعتمد هذه الخطة على بناء حضور رقمي قوي لمتجر HDF من خلال محتوى احترافي، تفاعل مستمر، واستراتيجيات إعلانية مدروسة، بهدف تحقيق نمو مستدام وزيادة المبيعات داخل السوق السعودي.
+            </p>
+            
+            <div class="mb-16">
+                <a href="https://api.whatsapp.com/send/?phone=966552809979&text&type=phone_number&app_absent=0" target="_blank" class="whatsapp-btn inline-flex items-center text-white px-10 py-5 rounded-2xl font-black text-2xl shadow-2xl transform hover:scale-110">
+                    <span class="ml-4">تواصل معنا الآن</span>
+                    <span class="text-4xl">💬</span>
+                </a>
+                <p class="mt-6 text-gray-400 font-bold tracking-widest">+966 55 280 9979</p>
+            </div>
+
+            <!-- Agency Footer -->
+            <div class="pt-12 border-t border-white/10">
+                <img src="https://i.ibb.co/xKLT4Bgd/file.jpg" alt="Shera3 Agency" class="w-24 h-24 rounded-2xl mx-auto mb-6 shadow-2xl object-cover border-2 border-brand-turquoise/30">
+                <h4 class="text-2xl font-bold text-white mb-2">shera3 agency</h4>
+                <p class="text-gray-500 font-bold text-sm">جميع الحقوق محفوظة لدى shera3 agency © 2026</p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
